@@ -12,6 +12,8 @@ Listen to your favorite songs using this music visualizer. If you want to listen
 * <https://github.com/joonheec/CC_JoonHee/tree/master/Final%20Project>
 
 ## Image Documentation
-![](https://github.com/joonheec/CC_JoonHee/blob/master/Final%20Project/music-visualizer-blue.gif)
 ![](https://github.com/joonheec/CC_JoonHee/blob/master/Final%20Project/music-visualizer-green.gif)
+
+![](https://github.com/joonheec/CC_JoonHee/blob/master/Final%20Project/music-visualizer-blue.gif)
+
 ![](https://github.com/joonheec/CC_JoonHee/blob/master/Final%20Project/music-visualizer-orange.gif)
